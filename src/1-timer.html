@@ -9,9 +9,29 @@
     <main>
       <p><a class="back-link" href="./index.html">Go back</a></p>
 
-      <h1>Timer</h1>
+      <input type="text" id="datetime-picker" />
+      <button type="button" data-start>Start</button>
+
+      <div class="timer">
+        <div class="field">
+          <span class="value" data-days>00</span>
+          <span class="label">Days</span>
+        </div>
+        <div class="field">
+          <span class="value" data-hours>00</span>
+          <span class="label">Hours</span>
+        </div>
+        <div class="field">
+          <span class="value" data-minutes>00</span>
+          <span class="label">Minutes</span>
+        </div>
+        <div class="field">
+          <span class="value" data-seconds>00</span>
+          <span class="label">Seconds</span>
+        </div>
+      </div>
     </main>
 
-    <script type="module" src="./1-timer.js"></script>
+    <script type="module" src="./js/1-timer.js"></script>
   </body>
 </html>
